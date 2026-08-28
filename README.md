@@ -4,6 +4,10 @@
 **ITSX26 Kurs 1: Grunder i IT och cybersäkerhet**  
 **Syfte:** Ge en praktisk, defensiv och pedagogisk introduktion till DevSecOps, säkerhetskontroller, dokumentation och ansvarsfull AI-användning.
 
+# Mitt första repository i ITSX26
+# Rasmus Hansson, ITSX26, 2026-08-26, Jag har valt utbildningen eftersom jag länge varit intresserad av datorer och teknik men även juridik och lagstiftning. Jag tror att denna utbildningen kan på ett bra sätt skapa arbetsmöjligheter som fyller just dem intressena. 
+
+
 ---
 
 ## 1. Vad du ska göra
@@ -12,7 +16,6 @@ I den här labben ska du arbeta med ett litet demo-repository som visar hur säk
 
 Du ska:
 
-# Mitt första repository i ITSX26
 
 1. Förstå repo-strukturen.
 2. Läsa och tolka en enkel pipeline.
