@@ -12,6 +12,8 @@ I den här labben ska du arbeta med ett litet demo-repository som visar hur säk
 
 Du ska:
 
+# Mitt första repository i ITSX26
+
 1. Förstå repo-strukturen.
 2. Läsa och tolka en enkel pipeline.
 3. Köra eller granska Bash- och Python-baserade säkerhetskontroller.
