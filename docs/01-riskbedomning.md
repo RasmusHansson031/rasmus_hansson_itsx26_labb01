@@ -7,6 +7,11 @@ Välj minst tre observationer från labben. Beskriv varje observation, koppla de
 | Observation | Påverkan på CIA | Riskbeskrivning | Föreslagen åtgärd | Prioritet |
 |---|---|---|---|---|
 | Exempel: debug-läge aktiverat | Konfidentialitet, riktighet | Debug kan exponera teknisk information | Säkerställ att debug är false i labbkonfig | Medel |
+
+
+
+
+
 |  |  |  |  |  |
 |  |  |  |  |  |
 |  |  |  |  |  |
