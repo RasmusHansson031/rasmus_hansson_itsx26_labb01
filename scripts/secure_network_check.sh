@@ -17,7 +17,7 @@ server_pid=""
 antal_ok=0
 antal_fail=0
 max_loggar=3
-dns_doman="does_not-existxyz-rasmushanssonin26.stämmerinte"
+dns_domain="example.com"
 
 # Temporär arbetsfil, ska städas bort med cleanup
 temp_fil=$(mktemp /tmp/network_check.XXXXXX)
@@ -55,7 +55,7 @@ Miljööversikt() {
 
         local adress
         adress="$(ip -brief addr 2>&1)"
-        log "INFO" "Miljö_obeservation: ${adress}"
+        log "INFO" "Miljö_observation: ${adress}"
 
         local default_route
         default_route="$(ip route show default 2>&1)"
@@ -103,10 +103,10 @@ Kontrollera_targets() {
 
 # Kollar om DNS fungerar för example.com, fungerar inte ovan i targets eftersom det är en ping. Ping kan misslyckas även om dns fungerar pga brandvägg.
 DNS_kontroll() {
-        if getent hosts "$dns_doman" >/dev/null 2>&1; then
-                log "OK" "DNS lyckades för ${dns_doman}"
+        if getent hosts "$dns_domain" >/dev/null 2>&1; then
+                log "OK" "DNS lyckades för ${dns_domain}"
         else
-                log "FAIL" "DNS-uppslag misslyckades för ${dns_doman}"
+                log "FAIL" "DNS-uppslag misslyckades för ${dns_domain}"
                 fel_log=1
         fi
 }
@@ -120,7 +120,7 @@ local_tjanstkontroll() {
         if curl -s --max-time 2 "http://127.0.0.1:${local_port}" >/dev/null 2>&1; then
                 log "OK" "Lokal tjänst på port ${local_port} svarar"
         else
-                log "FAIL" "Loakl tjänst på port ${local_port} svarar inte"
+                log "FAIL" "Lokal tjänst på port ${local_port} svarar inte"
                 fel_log=1
         fi
 }
