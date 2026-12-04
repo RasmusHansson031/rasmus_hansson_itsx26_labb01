@@ -192,8 +192,6 @@ A = Man kan logga så att användare inte råkat göra något fel dem kanske int
 # Kontroll 6 SSH
 
 Fungerade först inte. Eftersom jag inte angav rätt plats för filen, sedan var det om rättigheter till SSH filen.
-
-ssh -i ssh-key-2026-09-09.key ubuntu@129.151.223.144 = Permission denied
     Jag använde dir för att hitta filen, hittade inte den så jag letade på fel plats.
         Gick till där nyckelen var och fixade det sen så att jag angav rätt plats.
 
